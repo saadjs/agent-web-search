@@ -37,3 +37,7 @@ Vitest is the unit test runner. Name tests `*.test.ts` or `*.test.tsx` and coloc
 Always use Git atomic commits when committing. Use Conventional Commit messages, matching the existing history, for example `feat: add provider controls`, `fix: normalize domain parsing`, or `docs: update builder guide`. Do not mix unrelated feature, refactor, formatting, or documentation work. Never add `Co-Authored-by` trailers.
 
 Pull requests should include a short summary, linked issue when applicable, test results, and screenshots or recordings for visible UI changes. Note generated files, such as route tree updates.
+
+## Check the result
+
+For request builder changes, run `pnpm run test` and `pnpm run typecheck`. Compare the preview payload with the expected provider fields, including which optional fields should be absent.
